@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050914">
+  <title>Thank You | ANURAG CREATIONS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      overflow: hidden;
+      color: white;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(30, 105, 210, .19), transparent 38%),
+        #050914;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1px 1px at 15% 20%, white 99%, transparent),
+        radial-gradient(1px 1px at 80% 30%, #71d4ff 99%, transparent),
+        radial-gradient(2px 2px at 65% 75%, white 99%, transparent),
+        radial-gradient(1px 1px at 30% 85%, #71d4ff 99%, transparent);
+      background-size: 220px 220px, 280px 280px, 350px 350px, 250px 250px;
+      animation: stars 45s linear infinite;
+    }
+
+    @keyframes stars {
+      to { background-position: 220px 220px, -280px 280px, 350px -350px, -250px -250px; }
+    }
+
+    .thank-card {
+      position: relative;
+      width: 100%;
+      max-width: 570px;
+      padding: 58px 35px;
+      text-align: center;
+      border: 1px solid rgba(120, 185, 255, .2);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(255,255,255,.085), rgba(255,255,255,.025));
+      backdrop-filter: blur(22px);
+      box-shadow: 0 25px 100px rgba(0, 80, 190, .15);
+      animation: appear .8s ease both;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .check {
+      width: 82px;
+      height: 82px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 28px;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 39px;
+      background: linear-gradient(145deg, #1677e8, #53c5ff);
+      box-shadow: 0 0 45px rgba(55, 155, 255, .4);
+      animation: pop .65s .3s both;
+    }
+
+    @keyframes pop {
+      from { transform: scale(.4); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .eyebrow {
+      color: #71caff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: clamp(30px, 6vw, 43px);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      color: #72caff;
+    }
+
+    .message {
+      color: #a8b7cb;
+      font-size: 15px;
+      line-height: 1.8;
+      max-width: 390px;
+      margin: 0 auto 32px;
+    }
+
+    .home-button {
+      display: inline-block;
+      padding: 15px 27px;
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 12px;
+      background: linear-gradient(100deg, #1769d2, #38a8ff);
+      box-shadow: 0 8px 28px rgba(40, 130, 255, .25);
+      transition: .3s ease;
+    }
+
+    .home-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(40, 150, 255, .4);
+    }
+
+    .footer-text {
+      margin-top: 38px;
+      color: #66758b;
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    @media (max-width: 480px) {
+      .thank-card { padding: 45px 23px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="stars"></div>
+
+  <main class="thank-card">
+    <div class="check">✓</div>
+
+    <div class="eyebrow">ENQUIRY RECEIVED</div>
+
+    <h1>Thank You for<br><span>Choosing Us.</span></h1>
+
+    <p class="message">
+      Your enquiry has been successfully submitted.
+      Thank you for considering ANURAG CREATIONS.
+      We'll review your project details and get back to you.
+    </p>
+
+    <a href="index.html" class="home-button">← Back to Home</a>
+
+    <div class="footer-text">
+      ANURAG CREATIONS · IDEAS WITHOUT LIMITS
+    </div>
+  </main>
+</body>
+</html>
